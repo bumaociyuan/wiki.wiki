@@ -1,7 +1,7 @@
 #Vim Plugins
 
 1. NERDTree https://github.com/scrooloose/nerdtree
-2. 
+2. pathogen https://github.com/tpope/vim-pathogen
 
 #Vim Theme
 
