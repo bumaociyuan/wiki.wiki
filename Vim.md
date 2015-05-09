@@ -6,3 +6,4 @@
 #Vim Theme
 
 1. badwolf https://github.com/sjl/badwolf
+2. railscasts https://github.com/justincampbell/vim-railscasts
