@@ -18,4 +18,4 @@
 
 `ctrl` + `a` = Move to begin of line
 
-`ctrl` + `k` = Delete hole line before cursor
+`ctrl` + `k` = Delete whole line before cursor
