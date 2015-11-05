@@ -19,3 +19,7 @@
 `ctrl` + `a` = Move to begin of line
 
 `ctrl` + `k` = Delete whole line before cursor
+
+`ctrl` + `u` = Delete whole line
+
+`ctrl` + `w` = Delete previous word
