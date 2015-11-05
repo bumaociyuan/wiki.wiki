@@ -1,1 +1,2 @@
-Welcome to the macDev wiki!
+`ctrl`+`[`=`esc`
+`ctrl`+`h`=`delete`
