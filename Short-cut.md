@@ -1,5 +1,7 @@
 `ctrl` + `[` = `esc`
 
+`ctrl` + `j` = `return`
+
 `ctrl` + `h` = `delete`
 
 `ctrl` + `d` = `fn`+`delete`
@@ -17,5 +19,3 @@
 `ctrl` + `a` = Move to begin of line
 
 `ctrl` + `k` = Delete hole line before cursor
-
-
