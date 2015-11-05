@@ -1,3 +1,22 @@
-`ctrl`+`[`=`esc`
+`ctrl` + `[` = `esc`
 
-`ctrl`+`h`=`delete`
+`ctrl` + `h` = `delete`
+
+`ctrl` + `d` = `fn`+`delete`
+
+`ctrl` + `b` = `←`
+
+`ctrl` + `f` = `→`
+
+`ctrl` + `n` = `↓`
+
+`ctrl` + `p` = `↑`
+
+`ctrl` + `e` = Move to end of line
+
+`ctrl` + `a` = Move to begin of line
+
+`ctrl` + `k` = Delete hole line before cursor
+
+
+
