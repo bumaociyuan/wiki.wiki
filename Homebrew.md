@@ -4,3 +4,6 @@
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
+
+# Change mirror
+[解决 brew 慢的问题](http://bumaociyuan.github.io/mac/2015/11/05/fixed-brew-slow-problem.html)
