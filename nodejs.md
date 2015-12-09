@@ -2,6 +2,7 @@
 https://nodejs.org/en/
 
 #Change sources
+http://bumaociyuan.github.io/ruby/2014/06/17/ruby-change-source.html
 ```
 $ gem sources --remove https://rubygems.org/
 $ gem sources -a https://ruby.taobao.org/
