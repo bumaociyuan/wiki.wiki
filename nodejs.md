@@ -1,0 +1,20 @@
+#Install
+https://nodejs.org/en/
+
+#Change sources
+```
+$ gem sources --remove https://rubygems.org/
+$ gem sources -a https://ruby.taobao.org/
+$ gem sources -l
+*** CURRENT SOURCES ***
+
+https://ruby.taobao.org
+# 请确保只有 ruby.taobao.org
+$ gem install rails
+```
+
+#cnpm
+http://npm.taobao.org/
+```
+$ npm install -g cnpm --registry=https://registry.npm.taobao.org
+```
