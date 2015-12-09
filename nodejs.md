@@ -19,3 +19,10 @@ http://npm.taobao.org/
 ```
 $ npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
+
+# Fixing npm permissions
+https://docs.npmjs.com/getting-started/fixing-npm-permissions
+```
+$ _prefix=$(npm config get prefix)
+$ sudo chown -R `whoami` $_prefix
+```
