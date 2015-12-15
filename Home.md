@@ -1,1 +1,1 @@
-welcome
+[plugins](https://github.com/bumaociyuan/plugins/wiki)
