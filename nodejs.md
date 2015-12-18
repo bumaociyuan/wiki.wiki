@@ -26,3 +26,10 @@ https://docs.npmjs.com/getting-started/fixing-npm-permissions
 $ _prefix=$(npm config get prefix)
 $ sudo chown -R `whoami` $_prefix
 ```
+
+
+# Interesting repo
+[js-beauty]()
+[pm2]()
+[nodemon]()
+[]
