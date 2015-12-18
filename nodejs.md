@@ -29,7 +29,7 @@ $ sudo chown -R `whoami` $_prefix
 
 
 # Interesting repo
-* [js-beauty]()
-* [pm2]()
-* [nodemon]()
-* []
+* [js-beautify](https://github.com/beautify-web/js-beautify)
+* [pm2](https://github.com/Unitech/pm2)
+* [nodemon](https://github.com/remy/nodemon)
+* [cnpm](http://npm.taobao.org/)
