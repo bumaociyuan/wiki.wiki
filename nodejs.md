@@ -29,7 +29,7 @@ $ sudo chown -R `whoami` $_prefix
 
 
 # Interesting repo
-[js-beauty]()
-[pm2]()
-[nodemon]()
-[]
+* [js-beauty]()
+* [pm2]()
+* [nodemon]()
+* []
