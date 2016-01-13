@@ -27,9 +27,11 @@ $ _prefix=$(npm config get prefix)
 $ sudo chown -R `whoami` $_prefix
 ```
 
+# Debug
+* [nodemon](https://github.com/remy/nodemon)
+* [node-inspector](https://github.com/node-inspector/node-inspector)
 
 # Interesting repo
 * [js-beautify](https://github.com/beautify-web/js-beautify)
 * [pm2](https://github.com/Unitech/pm2)
-* [nodemon](https://github.com/remy/nodemon)
 * [cnpm](http://npm.taobao.org/)
