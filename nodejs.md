@@ -35,3 +35,4 @@ $ sudo chown -R `whoami` $_prefix
 * [js-beautify](https://github.com/beautify-web/js-beautify)
 * [pm2](https://github.com/Unitech/pm2)
 * [cnpm](http://npm.taobao.org/)
+pageres
