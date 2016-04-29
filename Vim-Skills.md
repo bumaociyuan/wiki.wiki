@@ -20,3 +20,10 @@ one, two, three
 1. Yank content with `y`
 2. Press `:` and <C-f> will enter vim command mode
 3. Edit command in vim mode press Return
+
+## Show Current Map List
+```
+:map
+:imap
+:vmap
+```
