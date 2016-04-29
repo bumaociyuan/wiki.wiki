@@ -10,4 +10,4 @@ one, two, three
 ...
 ```
 
-* Select all lines with <S-V> and type in `:ys3W"<CR>` or `:ys$"<CR>`
+* Select all lines with <S-V> and type in `:ys3W"⏎` or `:ys$"⏎`
