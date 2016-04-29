@@ -17,9 +17,7 @@ one, two, three
 * [http://vim.wikia.com/wiki/Ranges](http://vim.wikia.com/wiki/Ranges)
 
 ## Copy Content Using in Command Mode
-1. Yank content with `y`
-2. Press `:` and <C-f> will enter vim command mode
-3. Edit command in vim mode press Return
+1. Set `set clipboard=unnamed` in .vimrc
 
 ## Show Current Map List
 ```
