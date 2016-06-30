@@ -9,6 +9,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 [解决 brew 慢的问题](http://bumaociyuan.github.io/mac/2015/11/05/fixed-brew-slow-problem.html)
 
 # 升级vim
+http://stackoverflow.com/a/17103753/2480488
 
 ```
 brew upgrade vim
