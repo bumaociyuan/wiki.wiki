@@ -126,7 +126,7 @@
 	git push --all origin 				#push 所有tag 和所有branch到服务器
 
 
-# git-extras
+**git-extras**
 [git-extras](https://github.com/tj/git-extras)
 ```
 brew install git-extras
@@ -154,8 +154,7 @@ chmod +x post-receive
 
 ```
 
-
-**Create a Zip archive that contains the contents of the latest commit on the current branch. **
+**Create a Zip archive that contains the contents of the latest commit on the current branch.**
 
 ```
 git archive -o latest.zip HEAD
