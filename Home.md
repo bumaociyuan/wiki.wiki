@@ -3,3 +3,4 @@
 * [app](app)
 * [git](git)
 * [vim](vim)
+* [japanese](https://github.com/bumaociyuan/japanese/wiki)
