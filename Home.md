@@ -1,3 +1,3 @@
 * [plugins](https://github.com/bumaociyuan/plugins/wiki)
-* [swift](https://github.com/bumaociyuan/swift-note/wiki)
+* [swift](swift.md)
 * [app](https://github.com/bumaociyuan/macDev/wiki/awesome-apps)
