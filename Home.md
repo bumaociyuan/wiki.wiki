@@ -1,6 +1,6 @@
 * [plugins](https://github.com/bumaociyuan/plugins/wiki)
 * [swift](swift)
 * [app](app)
-* [git](git)
+* [git](https://github.com/bumaociyuan/git/wiki)
 * [vim](vim)
 * [japanese](https://github.com/bumaociyuan/japanese/wiki)
