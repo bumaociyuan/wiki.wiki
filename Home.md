@@ -2,5 +2,5 @@
 * [swift](swift)
 * [app](app)
 * [git](https://github.com/bumaociyuan/git/wiki)
-* [vim](vim)
+* [vim](https://github.com/bumaociyuan/vim/wiki)
 * [japanese](https://github.com/bumaociyuan/japanese/wiki)
