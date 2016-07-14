@@ -1,0 +1,3 @@
+[submodule "japanese.wiki"]
+	path = japanese.wiki
+	url = git@github.com:bumaociyuan/japanese.wiki.git
