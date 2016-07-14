@@ -4,3 +4,6 @@
 [submodule "git.wiki"]
 	path = git.wiki
 	url = git@github.com:bumaociyuan/git.wiki.git
+[submodule "plugins.wiki"]
+	path = plugins.wiki
+	url = git@github.com:bumaociyuan/plugins.wiki.git
