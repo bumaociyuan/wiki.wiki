@@ -7,3 +7,6 @@
 [submodule "plugins.wiki"]
 	path = plugins.wiki
 	url = git@github.com:bumaociyuan/plugins.wiki.git
+[submodule "vim.wiki"]
+	path = vim.wiki
+	url = git@github.com:bumaociyuan/vim.wiki.git
