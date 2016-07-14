@@ -14,11 +14,13 @@ https://ruby.taobao.org
 $ gem install rails
 ```
 
-#cnpm
-http://npm.taobao.org/
+~~#cnpm~~
+~~http://npm.taobao.org/~~
 ```
-$ npm install -g cnpm --registry=https://registry.npm.taobao.org
+~~$ npm install -g cnpm --registry=https://registry.npm.taobao.org~~
 ```
+# 源管理
+[nrm](https://github.com/Pana/nrm)
 
 # Fixing npm permissions
 https://docs.npmjs.com/getting-started/fixing-npm-permissions
