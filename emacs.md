@@ -1,3 +1,4 @@
+# Easter Egg
 1. Open the finder 
 2. Open Applications 
 3. Open Utilities 
