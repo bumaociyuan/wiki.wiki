@@ -1,6 +1,14 @@
-* [plugins](https://github.com/bumaociyuan/plugins/wiki)
+## 常用
 * [swift](swift)
 * [app](app)
-* [git](https://github.com/bumaociyuan/git/wiki)
-* [vim](https://github.com/bumaociyuan/vim/wiki)
-* [japanese](https://github.com/bumaociyuan/japanese/wiki)
+* [nodejs](nodejs)
+* [python](python)
+* [shell](shell)
+
+## 不常用
+* [homebrew](homebrew)
+* [PhotoShop](PhotoShop)
+* [Reveal](Reveal)
+* [ruby](ruby)
+* [Shortcut](Shortcut)
+* [emacs](emacs)
