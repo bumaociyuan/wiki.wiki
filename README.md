@@ -1,3 +1,7 @@
+## Clone 
+```
+git clone --recursive git@github.com:bumaociyuan/wiki.wiki.git 
+```
 ## Add new submodule
 ```
 git submodule add git-repo
