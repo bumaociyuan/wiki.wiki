@@ -10,3 +10,6 @@
 [submodule "vim.wiki"]
 	path = vim.wiki
 	url = git@github.com:bumaociyuan/vim.wiki.git
+[submodule "pi.wiki"]
+	path = pi.wiki
+	url = git@github.com:bumaociyuan/pi.wiki.git
