@@ -1,11 +1,11 @@
 ## 常用
-* [app](app.md)
-* [homebrew](homebrew.md)
-* [nodejs](nodejs.md)
-* [python](python.md)
-* [shell](shell.md)
-* [swift](swift.md)
-* [tmux](tmux.md)
+* [app](app)
+* [homebrew](homebrew)
+* [nodejs](nodejs)
+* [python](python)
+* [shell](shell)
+* [swift](swift)
+* [tmux](tmux)
 
 
 ## 不常用
