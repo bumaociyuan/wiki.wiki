@@ -1,7 +1,7 @@
 #!/bin/bash
 
 git submodule foreach 'git add . \
-git commit -mzx \
+git commit -m "zx" \
 git push || true'
 
 git add -A
