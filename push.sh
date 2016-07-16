@@ -1,8 +1,13 @@
 #!/bin/bash
 
-git submodule foreach 'git add . \
+git submodule foreach 'change=$(git status -s) \ 
+if [ ! -z $change ]\
+then \
+git add . && \
 git commit -m "zx" \
-git push || true'
+git push \
+fi \
+|| true'
 
 git add -A
 git commit -mzx
