@@ -1,10 +1,12 @@
 ## 常用
-* [app](app)
-* [homebrew](homebrew)
-* [nodejs](nodejs)
-* [python](python)
-* [shell](shell)
-* [swift](swift)
+* [app](app.md)
+* [homebrew](homebrew.md)
+* [nodejs](nodejs.md)
+* [python](python.md)
+* [shell](shell.md)
+* [swift](swift.md)
+* [tmux](tmux.md)
+
 
 ## 不常用
 * [PhotoShop](PhotoShop)
