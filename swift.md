@@ -1,3 +1,40 @@
+### swift swizzle function
+
+```swift
+extension UINavigationController {
+    
+    class func swizzlingMethod(clzz: AnyClass, oldSelector: Selector, newSelector: Selector) {
+        let oldMethod = class_getInstanceMethod(clzz, oldSelector)
+        let newMethod = class_getInstanceMethod(clzz, newSelector)
+        method_exchangeImplementations(oldMethod, newMethod)
+    }
+    
+	class func swizzleInit() {
+		swizzlingMethod(UINavigationController.self, oldSelector: #selector(UINavigationController.init(rootViewController:)), newSelector: #selector(UINavigationController.init(hackRootViewController:)))
+	}
+	
+	convenience init(hackRootViewController: UIViewController) {
+        self.init(navigationBarClass: CustomizedNavigationBar.self, toolbarClass: nil)
+        viewControllers = [hackRootViewController]
+	}
+	
+	public override class func initialize() {
+		struct Static {
+			static var token: dispatch_once_t = 0
+		}
+		
+		if self !== UINavigationController.self {
+			return
+		}
+		
+		dispatch_once(&Static.token) {
+			swizzleInit()
+		}
+	}
+}
+```
+
+
 ###oc cannot find swift static func declaration
 
 declared class in swift must inherit from `NSObject`
