@@ -10,3 +10,9 @@ $ defaults write com.decosoftware.deco ApplePressAndHoldEnabled -bool false
 https://github.com/tekezo/Karabiner 
 
 * recordit http://recordit.co/
+
+
+## Paw
+
+### Make own plugin
+[Create a code generator](https://luckymarmot.com/paw/doc/extensions/create-code-generator)
