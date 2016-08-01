@@ -16,3 +16,6 @@ https://github.com/tekezo/Karabiner
 
 ### Make own plugin
 [Create a code generator](https://luckymarmot.com/paw/doc/extensions/create-code-generator)
+
+### Cookies with paw
+[link](http://stackoverflow.com/questions/27580196/add-cookie-for-xdebug-in-paw)
