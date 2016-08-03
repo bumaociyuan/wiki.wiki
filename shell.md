@@ -1,3 +1,15 @@
+## Record terminal screencast
+```shell
+asciinema rec
+```
+
+**emmbed in html**
+
+```
+<script type="text/javascript" src="https://asciinema.org/a/7iui08u2d0db9ytdzuh0zd3ae.js" id="asciicast-7iui08u2d0db9ytdzuh0zd3ae" async></script>
+```
+
+
 ## curl execute shellscript from internet 
 
 ```shell
