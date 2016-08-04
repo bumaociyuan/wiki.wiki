@@ -1,3 +1,8 @@
+## ls sort by date
+```shell
+ls -tr
+ls -trl
+```
 ## Record terminal screencast
 ```shell
 asciinema rec
