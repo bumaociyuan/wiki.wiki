@@ -42,3 +42,11 @@ on error errMsg
 	display dialog "Error: " & errMsg
 end try
 ```
+
+## Keystroke two key with command down
+
+```
+	tell application "System Events"
+		     keystroke "r." using command down
+	end tell
+```
