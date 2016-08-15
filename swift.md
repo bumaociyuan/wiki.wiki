@@ -1,3 +1,21 @@
+### Diff `try`, `try?` and `try!`
+* try
+* try?
+* try!
+
+```
+// try?
+if let data = try? NSData(contentsOfURL: url, options: []) {
+	let json = JSON(data: data)
+	//TODO: do some thing
+} else {
+	showError()
+}
+
+// try! 
+let items = try! NSFileManager.defaultManager().contentsOfDirectoryAtPath(path)
+```
+
 ### Convert NSMutableArray to swift array
 
 ```
@@ -123,20 +141,6 @@ http://stackoverflow.com/questions/26074181/private-action-methods-in-swift-cras
 http://stackoverflow.com/questions/25230780/is-it-possible-to-allow-didset-to-be-called-during-initialization-in-swift
 
 
-### `throw` keyword
-
-```
-//examples
-if let data = try? NSData(contentsOfURL: url, options: []) {
-	let json = JSON(data: data)
-	//TODO: do some thing
-} else {
-	showError()
-}
-
-// and 
-let items = try! NSFileManager.defaultManager().contentsOfDirectoryAtPath(path)
-```
 
 ### Calling Type Methods Within An Instance Method
 ```
