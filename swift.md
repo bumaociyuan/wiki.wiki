@@ -1,3 +1,10 @@
+### Convert NSMutableArray to swift array
+
+```
+let swiftArray = JSONModel.arrayOfDictionariesFromModels(result_list) as NSArray as! [AISearchServiceModel]
+```
+
+
 ### Swift framework make a universal version
 
 [gist](https://gist.github.com/bumaociyuan/171a05a0f0f20e8da4b52d6eab5a4408)
