@@ -22,6 +22,12 @@ let items = try! NSFileManager.defaultManager().contentsOfDirectoryAtPath(path)
 let swiftArray = JSONModel.arrayOfDictionariesFromModels(result_list) as NSArray as! [AISearchServiceModel]
 ```
 
+### Convert swift dic to ns dic
+
+```
+let dic = ["key": "value"] as NSDictionary as! NSMutableDictionary
+```
+
 
 ### Swift framework make a universal version
 
