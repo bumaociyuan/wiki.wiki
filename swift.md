@@ -25,7 +25,7 @@ let swiftArray = JSONModel.arrayOfDictionariesFromModels(result_list) as NSArray
 ### Convert swift dic to ns dic
 
 ```
-let dic = ["key": "value"] as NSDictionary as! NSMutableDictionary
+let dic = ["key": "value"] as NSMutableDictionary
 ```
 
 
