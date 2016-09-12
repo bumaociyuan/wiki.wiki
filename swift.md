@@ -1,3 +1,6 @@
+### Debug autolayout
+[How to trap on UIViewAlertForUnsatisfiableConstraints?](http://stackoverflow.com/a/34855001/2480488)
+
 ### Diff `try`, `try?` and `try!`
 * try
 * try?
