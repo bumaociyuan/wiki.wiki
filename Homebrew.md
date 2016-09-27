@@ -23,3 +23,8 @@ brew install git --override-system-git
 brew upgrade git
 brew switch git 2.9.0
 ```
+
+# clean old version
+```
+brew cleanup vim
+```
