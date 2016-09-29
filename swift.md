@@ -73,7 +73,7 @@ extension UINavigationController {
 ```
 
 
-###oc cannot find swift static func declaration
+### oc cannot find swift static func declaration
 
 declared class in swift must inherit from `NSObject`
 
