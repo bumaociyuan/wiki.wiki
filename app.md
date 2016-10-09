@@ -19,3 +19,7 @@ https://github.com/tekezo/Karabiner
 
 ### Cookies with paw
 [link](http://stackoverflow.com/questions/27580196/add-cookie-for-xdebug-in-paw)
+
+## iTunes
+
+[iTunes crash every time](https://discussions.apple.com/thread/7456437?tstart=0)
