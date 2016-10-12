@@ -28,14 +28,19 @@ https://github.com/tekezo/Karabiner
 
 ### 手机调试
 
+* [官方文档](https://www.charlesproxy.com/documentation/configuration/browser-and-system-configuration/)
+
 1. [http://www.charlesproxy.com/getssl](http://www.charlesproxy.com/getssl) 手机打开安装证书
 2. 设置wifi 代理到 mac的ip port是8888
 3. 打开 Proxy->Proxy Setting->Enable transparent HTTP proxying
 
 ### HTTPS 调试
 
-1. 解压cer.zip 安装charles-proxy-ssl-proxying-certificate.crt 到电脑，安装ca.pem 到电脑
-2. 打开Charles 选择Proxy->macOS Proxy 开启电脑调试，Proxy->SSL Proxying Setting...->SSL Proxying->Add 添加Host 和Port(Host可以填* Port填443)
+1. [Charles ssl proxying](https://www.charlesproxy.com/documentation/additional/legacy-ssl-proxying/)
+2. [pem](http://www.charlesproxy.com/getssl) 电脑打开安装证书
+3. [cer](https://www.charlesproxy.com/assets/legacy-ssl/charles.crt)
+3. 解压cer.zip 安装charles-proxy-ssl-proxying-certificate.crt 到电脑，安装ca.pem 到电脑
+4. 打开Charles 选择Proxy->macOS Proxy 开启电脑调试，Proxy->SSL Proxying Setting...->SSL Proxying->Add 添加Host 和Port(Host可以填* Port填443)
 
 ### Chrome 调试
 
