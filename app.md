@@ -37,6 +37,10 @@ https://github.com/tekezo/Karabiner
 1. 解压cer.zip 安装charles-proxy-ssl-proxying-certificate.crt 到电脑，安装ca.pem 到电脑
 2. 打开Charles 选择Proxy->macOS Proxy 开启电脑调试，Proxy->SSL Proxying Setting...->SSL Proxying->Add 添加Host 和Port(Host可以填* Port填443)
 
+### Chrome 调试
+
+[Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif/related?utm_source=chrome-ntp-icon)
+
 ### Breakpoint
 
 1. 选中需要断点的请求，点击Enable Breakpoints
