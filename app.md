@@ -4,6 +4,19 @@
 # hold key and repeat
 $ defaults write com.decosoftware.deco ApplePressAndHoldEnabled -bool false
 ```
+## graph-easy
+
+```
+wget http://search.cpan.org/CPAN/authors/id/T/TE/TELS/graph/Graph-Easy-0.64.tar.gz
+tar -xzf Graph-Easy-0.64.tar.gz
+cd Graph-Easy-0.64
+perl Makefile.PL
+# if 报错没有Install 模块
+cpan Module::Install
+make test
+sudo make install
+PATH=$PATH:/usr/local/Cellar/perl/5.24.1/bin/
+```
 
 ## karabiner 
 
@@ -51,3 +64,5 @@ https://github.com/tekezo/Karabiner
 1. 选中需要断点的请求，点击Enable Breakpoints
 2. 断点停止时修改请求
 3. 点击excute两次，完成修改:)
+
+
