@@ -12,7 +12,7 @@ cd Graph-Easy
 perl Makefile.PL
 # if 报错没有Install 模块
 cpan Module::Install
-make test
+make test # 有中文补丁，可能不能通过，无所谓
 sudo make install
 PATH=$PATH:/usr/local/Cellar/perl/5.24.1/bin/
 ```
