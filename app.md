@@ -7,9 +7,8 @@ $ defaults write com.decosoftware.deco ApplePressAndHoldEnabled -bool false
 ## graph-easy
 
 ```
-wget http://search.cpan.org/CPAN/authors/id/T/TE/TELS/graph/Graph-Easy-0.64.tar.gz
-tar -xzf Graph-Easy-0.64.tar.gz
-cd Graph-Easy-0.64
+git clone git@github.com:bumaociyuan/Graph-Easy.git
+cd Graph-Easy
 perl Makefile.PL
 # if 报错没有Install 模块
 cpan Module::Install
