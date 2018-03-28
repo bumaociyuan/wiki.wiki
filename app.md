@@ -1,4 +1,10 @@
-
+## Sublime
+```
+# 中文乱码
+cd ~/Library/Application\ Support/Sublime\ Text\ 3/Packages
+git clone git@github.com:seanliang/ConvertToUTF8.git
+git clone -b osx git@github.com:seanliang/Codecs33.git
+```
 ## Deco
 ```
 # hold key and repeat
